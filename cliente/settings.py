@@ -24,12 +24,14 @@ sys.path.insert(0, APPS_DIR)
 # See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-kqcb-0dq_fgckcxposrcgf1t_&!wn!!lla7tym^l(@(i_28=tr'
+SECRET_KEY = 'django-insecure-q=g6guy4j&ffryi(ca@r-&frcu8%c_r$d^5q_i1grulpp2*xfv'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [*]
+
+LOGIN_URL = '/login/'
 
 
 # Application definition
@@ -50,7 +52,6 @@ PROJETO_APPS = [
 TERCEIRO_APPS = []
 
 INSTALLED_APPS = DJANGO_APPS + PROJETO_APPS + TERCEIRO_APPS
-
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
@@ -80,6 +81,7 @@ TEMPLATES = [
 ]
 
 WSGI_APPLICATION = 'cliente.wsgi.application'
+
 
 # Database
 # https://docs.djangoproject.com/en/6.0/ref/settings/#databases
